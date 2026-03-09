@@ -16,6 +16,8 @@
             "habilitado" => true,
             "casado" => false,
         ];
+
+        var_dump($pessoa);
     ?>
 </body>
 </html>
