@@ -7,17 +7,33 @@
 </head>
 <body>
     <?php
-        $pessoa = [
-            'cpf' => 12312323,
-            'nome' => 'Amanda Silvério',
-            'idade' => 33,
-            "sexo" => "F",
-            "salario" => 1066.7,
-            "habilitado" => true,
-            "casado" => false,
-        ];
+    //   $objPessoa = new stdClass();
+    //   $objPessoa->cpf = 12312323;
+    //   $objPessoa->nome = "Amanda Silvério";
+    //   $objPessoa->idade = 33;
+    //   $objPessoa->sexo = "F";
+    //   $objPessoa->salario = 1066.7;
+    //   $objPessoa->habilitado =  true;
+    //   $objPessoa->casado = false;
 
-        var_dump($pessoa);
+    // $x = 5;
+    // $y = 10;
+    // $z = $x + $y;
+    // echo "<h1>O valor de z é: {$z}</h1>";
+    // $z = $x . $y;
+    // echo "<h1>O valor de z é: {$z}</h1>";
+
+    // $nome = "José";
+    // $sobrenome = "Silva";
+
+    // $nomecompleto = $nome." ".$sobrenome;
+
+    // echo "<h2>O nome completo é {$nomecompleto} </h2>";
+
+    // $nome = "Armando";
+    // echo "Seja bem vindo {$nome} a nosa escola!";
+
+    
     ?>
 </body>
 </html>

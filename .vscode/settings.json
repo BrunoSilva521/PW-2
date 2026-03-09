@@ -1,6 +1,6 @@
 {
     "files.exclude": {
-      "docker-compose.yml": true,
+      "docker-compose.yml":true,
       "Dockerfile": true,
       ".github": true,
       "README.md": true,
