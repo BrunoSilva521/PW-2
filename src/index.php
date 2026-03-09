@@ -6,33 +6,25 @@
     <title>Document</title>
 </head>
 <body>
+    <!-- <div class="container">
+        <fieldset>
+            <legend>Dados do funcioário</legend>
+            <form method="get">
+                <label for ="input_nome">Nome:</label>
+                <input type="text" name="txtNome" id="input_nome">
+                <input type="submit" value ="Enviar">
+            </form>
+        </fieldset>
+    </div>  -->
+
+    <form method="get" action="tabuada.php">
+        <input type="number" name="tab">
+    </form>
+    
     <?php
-    //   $objPessoa = new stdClass();
-    //   $objPessoa->cpf = 12312323;
-    //   $objPessoa->nome = "Amanda Silvério";
-    //   $objPessoa->idade = 33;
-    //   $objPessoa->sexo = "F";
-    //   $objPessoa->salario = 1066.7;
-    //   $objPessoa->habilitado =  true;
-    //   $objPessoa->casado = false;
-
-    // $x = 5;
-    // $y = 10;
-    // $z = $x + $y;
-    // echo "<h1>O valor de z é: {$z}</h1>";
-    // $z = $x . $y;
-    // echo "<h1>O valor de z é: {$z}</h1>";
-
-    // $nome = "José";
-    // $sobrenome = "Silva";
-
-    // $nomecompleto = $nome." ".$sobrenome;
-
-    // echo "<h2>O nome completo é {$nomecompleto} </h2>";
-
-    // $nome = "Armando";
-    // echo "Seja bem vindo {$nome} a nosa escola!";
-
+    
+        // $nome = $_GET['txtNome'];
+        // echo "<h1>Seja bem vindo Sr(a). " . $nome . "</h1>";
     
     ?>
 </body>
