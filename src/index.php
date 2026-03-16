@@ -17,14 +17,39 @@
         </fieldset>
     </div>  -->
 
-    <form method="get" action="tabuada.php">
-        <input type="number" name="tab">
+    <form method="get">
+
+        <h1>Tabuada</h1>
+        <label for="txt_tab">Início:</label>
+        <input type="number" name="txt_tab">
+
+         <label for="txt_tab2">Termino:</label>
+        <input type="number" name="txt_tab2">
+        
+        <input type ="submit" value="Enviar">
+
+        
+
     </form>
     
     <?php
     
         // $nome = $_GET['txtNome'];
         // echo "<h1>Seja bem vindo Sr(a). " . $nome . "</h1>";
+
+        if(isset($_GET["txt_tab"])){
+            $tab = $_GET['txt_tab'];
+            $tab2 = $_GET['txt_tab2'];
+        
+             echo '<h1> Tabuada a ser construída do ' . $tab . " até o " . $tab2 . "</h1>";
+
+            for($x = $tab; $x <= $tab2; $x++){
+                $result = $x * $tab;
+                echo "<p>{$x} x {$tab} = <span style='color:purple;'>{$result}</span></p>";
+            }
+        }
+
+           
     
     ?>
 </body>
