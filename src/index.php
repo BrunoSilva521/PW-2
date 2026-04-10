@@ -14,18 +14,20 @@
 <?php
 include "lista_produtos.php";
 
+    echo '<div style="">';
     foreach($produtos as $produto){
     echo "
-    <div class='card' style='width: 18rem;'>
+    <div class='card' style='width: 20rem;'>
         <img src='{$produto['img']}' class='card-img-top' alt=''>
         <div class='card-body'>
             <h5 class='card-title'>{$produto['nome']}</h5>
             <p class='card-text'>{$produto['desc']}</p>
-            <p class='card-text'>{$produto['valor']}</p>
+            <p class='card-text' style='font-size: 25px; font-weight: 600;'>{$produto['valor']}</p>
         </div>
     </div>
     ";
     }
+    echo '</div>'
 ?>
 </body>
 </html>
