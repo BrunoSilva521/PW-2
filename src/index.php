@@ -14,20 +14,32 @@
 <?php
 include "lista_produtos.php";
 
-    echo '<div style="">';
-    foreach($produtos as $produto){
+echo '<div class="container mt-5 pt-5">';
+echo '<div class="row">';
+
+foreach($produtos as $produto){
     echo "
-    <div class='card' style='width: 20rem;'>
-        <img src='{$produto['img']}' class='card-img-top' alt=''>
-        <div class='card-body'>
-            <h5 class='card-title'>{$produto['nome']}</h5>
-            <p class='card-text'>{$produto['desc']}</p>
-            <p class='card-text' style='font-size: 25px; font-weight: 600;'>{$produto['valor']}</p>
+    <div class='col-12 col-sm-6 col-md-6 col-lg-4 mb-4'>
+        <div class='card h-100 shadow-sm'>
+            <img src='{$produto['img']}' class='card-img-top' alt=''>
+
+            <div class='card-body d-flex flex-column'>
+
+                <h5 class='card-title'>{$produto['nome']}</h5>
+                <p class='card-text'>{$produto['desc']}</p>
+
+                <p class='card-text fs-4 fw-bold'>
+                    {$produto['valor']}
+                </p>
+
+                <a href='#' class='btn btn-primary mt-auto'>Comprar</a>
+            </div>
         </div>
     </div>
     ";
-    }
-    echo '</div>'
+}
+
+echo '</div></div>';
 ?>
 </body>
 </html>

@@ -67,7 +67,7 @@ $produtos = [
         "id" => "10",
         "nome" => "Kit de 27 Unidades de cores sortidas",
         "img" => "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lz6bkb7vk68l80",
-        "desc" => "O kit com 27 esmaltes Risqué em cores sortidas é perfeito para quem ama variedade e não abre mão de ter opções para todas as ocasiões. Ele reúne uma grande seleção de tons — desde os clássicos como vermelhos, nudes e rosas, até cores mais modernas, intensas e fashionistas — permitindo criar combinações infinitas de estilos. Ideal tanto para uso pessoal quanto profissional, esse kit é uma verdadeira coleção completa para quem faz unhas com frequência ou trabalha com manicure. Com ele, você sempre terá a cor certa para cada momento, seja algo discreto e elegante ou ousado e chamativo.",
+        "desc" => "O kit com 27 esmaltes Risqué em cores sortidas é perfeito para quem ama variedade e não abre mão de ter opções para todas as ocasiões. Ele reúne uma grande seleção de tons — desde os clássicos como vermelhos, nudes e rosas, até cores mais modernas, intensas e fashionistas — permitindo criar combinações infinitas de estilos.    Ideal tanto para uso pessoal quanto profissional, esse kit é uma verdadeira coleção completa para quem faz unhas com frequência ou trabalha com manicure. Com ele, você sempre terá a cor certa para cada momento, seja algo discreto e elegante ou ousado e chamativo.",
         "valor" => "R$300,00",
     ],
 
