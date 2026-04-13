@@ -9,7 +9,7 @@ $produtos = [
     ],
     [
         "id" => "2",
-        "nome" => "Kit BRIDGITON",
+        "nome" => "Kit BRIDGERTON",
         "img" => "https://tse2.mm.bing.net/th/id/OIP.cMfribx0yByjYTQ5I6KzxgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
         "desc" => "Inspirado no universo elegante da série Bridgerton, o kit traz cores sofisticadas e românticas que refletem luxo e estilo. Com acabamentos variados, os esmaltes oferecem alta cobertura, brilho intenso, secagem rápida e longa duração, além de fórmula hipoalergênica.",
         "valor" => "R$500,00",
