@@ -7,7 +7,7 @@ function somar_v1(): float{
 
 function somar_v2(): void{
     $resultado = 10 + 10;
-    echo "Soma: {$resultado}";
+    echo "<p style='color: purple;'>Soma: {$resultado} </p>";
 }
 
 function somar_v3(float $x, float $y): float{
@@ -21,5 +21,8 @@ function somar_v4($x, $y): float{
     $resultado = array_sum($valores);
     return $resultado;
 }
+
+
+
 
 ?>
