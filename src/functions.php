@@ -21,7 +21,7 @@ function somar_v4($x, $y): float{
     $resultado = array_sum($valores);
     return $resultado;
 }
-
+                                                    
 function nomeCompleto($nome, $sobrenome): string {
     return "{$nome} {$sobrenome}";
 }
