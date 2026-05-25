@@ -77,6 +77,126 @@ function somaDosValores($numeros=[], $callBack){
 }
 
 
-// function areaTriangulo(): float{
+//exercicio 8
 
-// }
+$noticias = [
+    [
+        "Titulo1" => "tecnologia-no-brasil",
+        "Titulo2" => "Mercado de Jogos"
+    ]
+];
+
+function montarVitrineNoticias($noticias){
+    // $noticias2 = [
+    //     "Titulo1" => criarSlug($noticias["Titulo1"], "-"),
+    //     "Titulo2" => criarSlug($noticias["Titulo2"], "-")
+    // ];
+
+    $titulosSlug = [];
+    $titulos = [];
+    $count = 0;
+
+    foreach($noticias as $x){
+        $count++;
+        $titulo = criarSlug($x, "-");
+        $titulosSlug[] = $titulo;
+        $titulos[] = "Titulo" . $count;
+    }
+
+    return criarArrayAssociativo([$titulos], [$titulosSlug]);
+
+} 
+
+//exercicio 9
+
+$alunos = [
+    ["Lia" => [10,10,10]],
+];
+
+function GerarBoletimRapido ($alunos)
+{  
+    $nomes = [];
+    $mediaSituacao = [];
+    foreach($alunos as $nome => $notas){
+        $media = calcularMedia($notas);
+        $situacao = "";
+
+        if($media >= 7.0){
+            $situacao = "Aprovado";
+        } else if($media >= 5.0 && $media < 7.0){
+            $situacao = "Recuperação";
+        } else {
+            $situacao = "Reprovado";
+        }
+
+        $nomes[] = $nome;
+        $mediaSituacao[] = number_format($media, 1, ",", ".") . " - " . $situacao;
+    }
+
+    return criarArrayAssociativo([$nomes], [$mediaSituacao]);
+}
+
+
+//exercicio 10
+
+$nomeEvento = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAa";
+$dataEvento = "20/10/1999";
+
+function resumoEvento($nomeEvento, $dataEvento){
+    $dataBr = converterDataParaBD($dataEvento);
+    $diferenca = diferencaDias(date("l"), $dataEvento);
+
+    return "EVENTO: " . capitalizarPalavras($nomeEvento) . " | DATA: " . dataExtenso($dataBr) . " | DIAS: " . $diferenca;
+}
+
+//exercicio 11
+function higienizarCadastros($usuarios) {
+    $usuariosValidos = [];
+
+    foreach ($usuarios as $usuario) {
+        $nome     = $usuario['nome'];
+        $email    = $usuario['email'];
+        $telefone = $usuario['telefone'];
+
+        $emailValido    = validarEmail($email);
+        $telefoneValido = validarTelefone($telefone);
+
+        if ($emailValido == true && $telefoneValido == true) {
+            
+            $nomeLimpo     = limparEspacos($nome);
+            $nomeFormatado = capitalizarPalavras($nomeLimpo);
+            
+            
+            $nomeSlug = criarSlug($nomeFormatado);
+
+            $usuarioHigienizado = criarArrayAssociativo(["nome", "email", "telefone", "slug_nome"], [$nomeFormatado, $email, $telefone, $nomeSlug]);
+
+            $usuariosValidos[] = $usuarioHigienizado;
+        }
+    }
+
+    return $usuariosValidos;
+}
+
+// exercício 12
+
+$textoTags = "php, web, backend, web, api";
+
+function gerarTagsProduto($textoTags){
+    $texto = "";
+
+    $texto = dividirString($textoTags, ", ");
+    
+    $texto = limparEspacos($texto);
+    
+    $texto = removerDuplicatas($texto);
+    
+    $texto = ordenarAlfabeticamente($texto);
+
+    $texto = capitalizarPrimeira($texto);
+
+    $texto = dividirString($texto, " | ");
+
+    return $texto;
+    
+}
